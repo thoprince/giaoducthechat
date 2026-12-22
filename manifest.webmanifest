@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Ứng Dụng Tự Động Nhận Xét - Môn GDTC",
+  "short_name": "Nhận Xét GDTC",
+  "description": "Ứng Dụng Tự Động Nhận Xét - Môn Giáo Dục Thể Chất theo Thông tư 27/2020/TT-BGDĐT. Trường Tiểu Học Tân Hộ Cơ.",
+  "lang": "vi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#e9f2f5",
+  "theme_color": "#0b3d91",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
