@@ -503,6 +503,22 @@ header>div.lg\:hidden::after{font-size:clamp(16px,3.6vw,30px)!important}
   header>div.lg\:hidden::after{letter-spacing:.02em!important}
 }
 </style>
+<style id="gdtc-layout-fix">
+/* Nút học kỳ đang chọn: đã có dấu ✓ nên ẩn chấm xanh "có dữ liệu" cho gọn */
+.hk-btn[aria-selected="true"] span.rounded-full.ring-2{display:none!important}
+.hk-btn span.rounded-full.ring-2{margin-left:2px}
+/* Điện thoại: ô tìm tên xuống hàng riêng, rộng hết để đọc đủ chữ gợi ý */
+@media (max-width:639px){
+  main div.flex.w-full.items-center.gap-2:has(>div.relative>input[placeholder]){flex-wrap:wrap}
+  main div.flex.w-full.items-center.gap-2:has(>div.relative>input[placeholder])>select{flex:1 1 100%}
+  main div.flex.w-full.items-center.gap-2>div.relative:has(>input[placeholder]){flex:1 1 100%}
+  main div.relative>input[placeholder]{height:40px;font-size:14px}
+}
+/* Thanh công cụ: màn 1280–1499px không đủ chỗ cho 2 nhóm trên 1 hàng → xếp thành 2 hàng gọn */
+@media (min-width:1280px) and (max-width:1499px){
+  main div.flex.flex-col.xl\:flex-row:has(>div.overflow-x-auto){flex-direction:column!important;align-items:flex-start!important}
+}
+</style>
 <style id="gdtc-toast-fix">
 /* Thông báo góc dưới: nền đặc để chữ không đè lên nội dung phía sau */
 html[data-mode="dark"] .toast-pop{background-color:#0f1b2d!important;box-shadow:0 14px 34px rgba(0,0,0,.55)!important}
