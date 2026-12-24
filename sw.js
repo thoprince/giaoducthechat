@@ -1,6 +1,6 @@
 /* Service worker – Ứng Dụng Tự Động Nhận Xét GDTC
    Đổi số phiên bản khi cập nhật index.html để máy người dùng tải bản mới. */
-const VERSION = 'gdtc-v5';
+const VERSION = 'gdtc-v9';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {

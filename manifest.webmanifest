@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "UngDung_GDTC",
-  "short_name": "UngDung_GDTC",
+  "name": "Giáo Dục Thể Dục",
+  "short_name": "Giáo Dục Thể Dục",
   "description": "Ứng Dụng Tự Động Nhận Xét - Môn Giáo Dục Thể Chất theo Thông tư 27/2020/TT-BGDĐT. Trường Tiểu Học Tân Hộ Cơ.",
   "lang": "vi",
   "start_url": "./index.html",
